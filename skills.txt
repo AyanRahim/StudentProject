@@ -5,3 +5,4 @@ MY SKILLS
 3. CSS
 4. Git and GitHub
 5. Problem Solving
+6. java
